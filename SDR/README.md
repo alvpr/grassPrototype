@@ -1,5 +1,9 @@
 # GNU Radio prototype
 
+[![GNU Radio transmitter flowgraph showing packet generation, GrassC Tx and the two antenna paths through OFDM carrier allocation.](Grass_L16_tx.png)](Grass_L16.pdf)
+
+*Transmitter excerpt from the L = 16 GNU Radio flowgraph. [View the full transmitter and receiver (PDF)](Grass_L16.pdf) or [open the editable flowgraph](Grass_L16.grc).*
+
 Each row links an editable GNU Radio Companion flowgraph and its generated Python script. All five configurations use two transmit and two receive channels on USRP hardware, including the Rayleigh experiments.
 
 | Experiment | L | Flowgraph | Python | Sample rate |
