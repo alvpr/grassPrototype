@@ -2,7 +2,7 @@
 
 This repository accompanies the manuscript
 
-> Á. Pendás-Recondo, E. Pendás-Recondo, Á. F. Vaquero, M. R. Pino and J. A. López-Fernández, “Noncoherent MIMO in the FR3 Upper Mid-Band Using Grassmannian Signaling: Prototype and Experimental Evaluation.”
+> Á. Pendás-Recondo, E. Pendás-Recondo, Á. F. Vaquero, M. R. Pino and J. A. López-Fernández, “Noncoherent MIMO in the FR3 Upper Mid-Band Using Grassmannian Signaling: Prototype and Experimental Evaluation,” [arXiv:2610.08056](https://arxiv.org/abs/2610.08056), Oct. 2026. DOI [10.48550/arXiv.2610.08056](https://doi.org/10.48550/arXiv.2610.08056).
 
 The prototype transmits a Grassmannian codeword over four OFDM time slots using two transmit and two receive antennas. The receiver selects a codeword without estimating the channel matrix.
 
