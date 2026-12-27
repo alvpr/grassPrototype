@@ -1,0 +1,37 @@
+id: grass_grassc_rx
+label: GrassC Rx
+category: '[grass]'
+
+templates:
+  imports: import grass
+  make: grass.grassc_rx(${c16})
+
+
+parameters:
+  - id: c16
+    label: "L Sym"
+    dtype: int
+    default: 16
+    description: "Use C16"
+
+
+inputs:
+  - domain: stream
+    dtype: complex
+    label: Ant1
+
+  - domain: stream
+    dtype: complex
+    label: Ant2
+
+
+
+outputs:
+  - domain: stream
+    dtype: byte
+
+
+
+#  'file_format' specifies the version of the GRC yml format used in the file
+#  and should usually not be changed.
+file_format: 1

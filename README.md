@@ -1,0 +1,20 @@
+# Noncoherent MIMO in the FR3 Upper Mid-Band Using Grassmannian Signaling
+
+This repository accompanies the manuscript
+
+> Á. Pendás-Recondo, E. Pendás-Recondo, Á. F. Vaquero, M. R. Pino and J. A. López-Fernández, “Noncoherent MIMO in the FR3 Upper Mid-Band Using Grassmannian Signaling: Prototype and Experimental Evaluation.”
+
+The prototype transmits a Grassmannian codeword over four OFDM time slots using two transmit and two receive antennas. The receiver selects a codeword without estimating the channel matrix.
+
+| Goal | Start here | Requirements |
+|---|---|---|
+| Reproduce the symbol error rate curves in Figures 1 and 2 | [MATLAB simulations](MATLAB/README.md) | MATLAB R2020b or later |
+| Run the two- or sixteen-point prototype and the Doppler experiment | [SDR implementation](SDR/README.md) | GNU Radio 3.9, both included modules, UHD and USRP hardware |
+
+## MATLAB
+
+Open [MATLAB](MATLAB/) and run `fig1` for phase drift under Rayleigh fading or `fig2` for Rician fading. Each script generates its own Monte Carlo samples. The constellation files are included.
+
+## SDR
+
+The [SDR folder](SDR/) contains five GNU Radio Companion flowgraphs, their generated Python scripts and the source for [gr-grass](SDR/gr-grass/) and [gr-demonstrator](SDR/gr-demonstrator/). Review the [radio settings](SDR/README.md#radio-settings) before running a flowgraph. The prototype uses an external frequency conversion stage to reach 15 GHz.

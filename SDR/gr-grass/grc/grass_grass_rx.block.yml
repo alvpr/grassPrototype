@@ -1,0 +1,25 @@
+id: grass_grass_rx
+label: Grass Rx
+category: '[grass]'
+
+templates:
+  imports: import grass
+  make: grass.grass_rx()
+
+inputs:
+  - domain: stream
+    dtype: complex
+    label: Ant1
+
+  - domain: stream
+    dtype: complex
+    label: Ant2
+
+
+
+outputs:
+  - domain: stream
+    dtype: byte
+
+
+file_format: 1

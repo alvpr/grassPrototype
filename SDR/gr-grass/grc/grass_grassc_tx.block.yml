@@ -1,0 +1,29 @@
+id: grass_grassc_tx
+label: GrassC Tx
+category: '[grass]'
+
+templates:
+  imports: import grass
+  make: grass.grassc_tx(${c16})
+
+
+parameters:
+  - id: c16
+    label: "L Sym"
+    dtype: int
+    default: 16
+    description: "Use C16"
+
+inputs:
+  - domain: stream
+    dtype: byte
+
+outputs:
+  - domain: stream
+    dtype: complex
+    label: Ant1
+  - domain: stream
+    dtype: complex
+    label: Ant2
+
+file_format: 1

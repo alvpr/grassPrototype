@@ -1,0 +1,43 @@
+id: grass_grassc_rx_golay
+label: GrassC Rx Golay
+category: '[grass]'
+
+templates:
+  imports: import grass
+  make: grass.grassc_rx_golay(${golay_len}, ${info_len}, ${sync_threshold})
+
+#  Make one 'parameters' list entry for every parameter you want settable from the GUI.
+#     Keys include:
+#     * id (makes the value accessible as keyname, e.g. in the make entry)
+#     * label (label shown in the GUI)
+#     * dtype (e.g. int, float, complex, byte, short, xxx_vector, ...)
+parameters:
+- id: golay_len
+  label: Golay Len
+  dtype: int
+
+- id: info_len
+  label: Info Len
+  dtype: int
+
+- id: sync_threshold
+  label: Sync Threshold
+  dtype: float
+
+inputs:
+  - domain: stream
+    dtype: complex
+    label: Ant1
+
+  - domain: stream
+    dtype: complex
+    label: Ant2
+
+
+
+outputs:
+  - domain: stream
+    dtype: byte
+
+
+file_format: 1

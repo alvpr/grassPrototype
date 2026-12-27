@@ -1,0 +1,29 @@
+id: grass_header_message
+label: Header Message
+category: '[grass]'
+
+templates:
+  imports: import grass
+  make: grass.header_message(${h_bytes}, ${p_length})
+
+parameters:
+  - id: h_bytes
+    label: Header Bytes
+    dtype: int
+    default: 4
+
+  - id: p_length
+    label: Payload Length
+    dtype: int
+    default: 100
+
+inputs:
+  - domain: stream
+    dtype: byte
+
+outputs:
+  - domain: message
+    id: header_data
+    optional: false
+
+file_format: 1
