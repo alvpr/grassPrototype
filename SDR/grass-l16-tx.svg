@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1476" height="578" viewBox="0 0 1476 578">
+<title>Grass_L16.grc — Grassmannian transmitter and two antenna paths</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="6" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#141414"/></marker></defs>
+<rect width="1476" height="578" fill="white"/>
+<g fill="none" stroke="#141414" stroke-width="2">
+<path d="M1248 148 C1268 148 1264 148 1284 148" marker-end="url(#arrow)"/>
+<path d="M1248 430 C1268 430 1264 430 1284 430" marker-end="url(#arrow)"/>
+<path d="M614 148 C634 148 630 148 650 148" marker-end="url(#arrow)"/>
+<path d="M1044 64 C1066 64 1062 64 1084 64" marker-end="url(#arrow)"/>
+<path d="M1044 120 C1066 120 1062 120 1084 120" marker-end="url(#arrow)"/>
+<path d="M1044 232 C1066 232 1062 232 1084 232" marker-end="url(#arrow)"/>
+<path d="M1044 514 C1066 514 1062 514 1084 514" marker-end="url(#arrow)"/>
+<path d="M1044 402 C1066 402 1062 402 1084 402" marker-end="url(#arrow)"/>
+<path d="M1044 176 C1066 176 1062 176 1084 176" marker-end="url(#arrow)"/>
+<path d="M1044 458 C1066 458 1062 458 1084 458" marker-end="url(#arrow)"/>
+<path d="M1044 346 C1066 346 1062 346 1084 346" marker-end="url(#arrow)"/>
+<path d="M614 430 C634 430 630 430 650 430" marker-end="url(#arrow)"/>
+<path d="M831 64 C853 64 849 64 871 64" marker-end="url(#arrow)"/>
+<path d="M831 120 C853 120 849 120 871 120" marker-end="url(#arrow)"/>
+<path d="M831 176 C853 176 849 176 871 176" marker-end="url(#arrow)"/>
+<path d="M831 232 C853 232 849 232 871 232" marker-end="url(#arrow)"/>
+<path d="M831 346 C853 346 849 346 871 346" marker-end="url(#arrow)"/>
+<path d="M831 402 C853 402 849 402 871 402" marker-end="url(#arrow)"/>
+<path d="M831 458 C853 458 849 458 871 458" marker-end="url(#arrow)"/>
+<path d="M831 514 C853 514 849 514 871 514" marker-end="url(#arrow)"/>
+<path d="M371 265 C407 265 401 148 437 148" marker-end="url(#arrow)"/>
+<path d="M371 313 C407 313 401 430 437 430" marker-end="url(#arrow)"/>
+<path d="M197 289 C216 289 213 289 232 289" marker-end="url(#arrow)"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#090d21">
+<g id="virtual_source_2" transform="translate(16 289)">
+  <rect y="-30" width="172" height="60" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="86" y="-4" font-weight="bold">Virtual Source</text>
+  <text x="86" y="17" font-size="14">Stream ID: Payload Bits</text>
+  <rect x="172" y="-7" width="9" height="14" fill="#ca00f6" stroke="#7a009c"/>
+</g>
+<g id="grass_grassc_tx_1" transform="translate(242 289)">
+  <rect y="-44" width="120" height="88" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="60" y="-4" font-weight="bold">GrassC Tx</text>
+  <text x="60" y="17" font-size="14">L Sym: 16</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#ca00f6" stroke="#7a009c"/>
+  <rect x="120" y="-31" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="120" y="17" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0" transform="translate(447 148)">
+  <rect y="-28" width="158" height="56" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="79" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="79" y="17" font-size="14">Items: 4</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="158" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_vector_to_streams_0" transform="translate(660 148)">
+  <rect y="-105" width="162" height="210" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="81" y="-4" font-weight="bold">Vector to Streams</text>
+  <text x="81" y="17" font-size="14">Streams: 4</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="162" y="-91" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="162" y="-35" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="162" y="21" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="162" y="77" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_1" transform="translate(881 64)">
+  <rect y="-24" width="154" height="48" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="77" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="77" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="154" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_1_0" transform="translate(881 120)">
+  <rect y="-24" width="154" height="48" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="77" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="77" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="154" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_1_1" transform="translate(881 176)">
+  <rect y="-24" width="154" height="48" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="77" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="77" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="154" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_1_0_0" transform="translate(881 232)">
+  <rect y="-24" width="154" height="48" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="77" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="77" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="154" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_mux_2" transform="translate(1094 148)">
+  <rect y="-105" width="145" height="210" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="72.5" y="-4" font-weight="bold">Stream Mux</text>
+  <text x="72.5" y="17" font-size="14">Lengths: 1, 1, 1, 1</text>
+  <rect x="-9" y="-91" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="-9" y="-35" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="-9" y="21" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="-9" y="77" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="145" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_vector_to_stream_2" transform="translate(1294 148)">
+  <rect y="-28" width="156" height="56" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="78" y="-4" font-weight="bold">Vector to Stream</text>
+  <text x="78" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="156" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_2" transform="translate(447 430)">
+  <rect y="-28" width="158" height="56" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="79" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="79" y="17" font-size="14">Items: 4</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="158" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_vector_to_streams_0_0" transform="translate(660 430)">
+  <rect y="-105" width="162" height="210" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="81" y="-4" font-weight="bold">Vector to Streams</text>
+  <text x="81" y="17" font-size="14">Streams: 4</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="162" y="-91" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="162" y="-35" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="162" y="21" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="162" y="77" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_1_2" transform="translate(881 346)">
+  <rect y="-24" width="154" height="48" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="77" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="77" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="154" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_1_0_1" transform="translate(881 402)">
+  <rect y="-24" width="154" height="48" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="77" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="77" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="154" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_1_1_0" transform="translate(881 458)">
+  <rect y="-24" width="154" height="48" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="77" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="77" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="154" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_to_vector_0_1_0_0_0" transform="translate(881 514)">
+  <rect y="-24" width="154" height="48" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="77" y="-4" font-weight="bold">Stream to Vector</text>
+  <text x="77" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="154" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_stream_mux_2_0" transform="translate(1094 430)">
+  <rect y="-105" width="145" height="210" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="72.5" y="-4" font-weight="bold">Stream Mux</text>
+  <text x="72.5" y="17" font-size="14">Lengths: 1, 1, 1, 1</text>
+  <rect x="-9" y="-91" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="-9" y="-35" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="-9" y="21" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="-9" y="77" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="145" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<g id="blocks_vector_to_stream_2_0" transform="translate(1294 430)">
+  <rect y="-28" width="156" height="56" fill="#f1ecff" stroke="#62616a" stroke-width="1.7"/>
+  <text x="78" y="-4" font-weight="bold">Vector to Stream</text>
+  <text x="78" y="17" font-size="14">Items: 56</text>
+  <rect x="-9" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+  <rect x="156" y="-7" width="9" height="14" fill="#499cff" stroke="#255193"/>
+</g>
+<text x="368" y="188" font-size="15" font-weight="bold">Ant1</text>
+<text x="368" y="402" font-size="15" font-weight="bold">Ant2</text>
+</g>
+</svg>

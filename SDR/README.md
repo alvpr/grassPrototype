@@ -1,5 +1,9 @@
 # GNU Radio prototype
 
+[![GrassC Tx maps payload bits to two antenna paths. Each path separates four time slots, groups 56 samples per slot and multiplexes the four vectors.](grass-l16-tx.svg)](Grass_L16.grc)
+
+*Transmitter excerpt redrawn from [Grass_L16.grc](Grass_L16.grc). Each antenna path groups the symbols for 56 active subcarriers in each of four OFDM time slots.*
+
 Each row links an editable GNU Radio Companion flowgraph and its generated Python script. All five configurations use two transmit and two receive channels on USRP hardware, including the Rayleigh experiments.
 
 | Experiment | L | Flowgraph | Python | Sample rate |
