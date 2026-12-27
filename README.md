@@ -6,6 +6,10 @@ This repository accompanies the manuscript
 
 The prototype transmits a Grassmannian codeword over four OFDM time slots using two transmit and two receive antennas. The receiver selects a codeword without estimating the channel matrix.
 
+The MATLAB simulations and the SDR prototype use the Grassmannian constellations presented in
+
+> Á. Pendás-Recondo and E. Pendás-Recondo, “[A Structured Family of Grassmannian Constellations via Geodesic Mapping for MIMO Noncoherent Communications](https://ieeexplore.ieee.org/document/11639612/),” *IEEE Transactions on Wireless Communications*, vol. 25, pp. 21089–21104, 2026.
+
 | Goal | Start here | Requirements |
 |---|---|---|
 | Reproduce the symbol error rate curves in Figures 1 and 2 | [MATLAB simulations](MATLAB/README.md) | MATLAB R2020b or later |
