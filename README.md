@@ -6,6 +6,10 @@ This repository accompanies the manuscript
 
 The prototype transmits a Grassmannian codeword over four OFDM time slots using two transmit and two receive antennas. The receiver selects a codeword without estimating the channel matrix.
 
+[![Three labeled photos showing the transmit and receive antennas, USRPs, OctoClock, power supply, amplifiers, local oscillator, waveguide filters, mixers and power splitter.](assets/prototype.jpg)](assets/prototype.jpg)
+
+*Figure 5. The 15 GHz prototype at the University of Oviedo. From left to right, the complete setup, the radios and timing equipment, and the frequency conversion hardware.*
+
 The MATLAB simulations and the SDR prototype use the Grassmannian constellations presented in
 
 > Á. Pendás-Recondo and E. Pendás-Recondo, “[A Structured Family of Grassmannian Constellations via Geodesic Mapping for MIMO Noncoherent Communications](https://ieeexplore.ieee.org/document/11639612/),” *IEEE Transactions on Wireless Communications*, vol. 25, pp. 21089–21104, 2026.
